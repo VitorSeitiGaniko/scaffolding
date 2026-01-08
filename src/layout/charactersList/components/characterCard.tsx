@@ -1,4 +1,4 @@
-import type { HarryPotterCharacterNormalized } from '../../../models';
+import type { HarryPotterCharacterNormalized } from '../../../model';
 
 const CharacterCard = ({
   name,

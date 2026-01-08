@@ -6,7 +6,7 @@ import {
   type PropsWithChildren,
   type SetStateAction,
 } from 'react';
-import type { HarryPotterCharacterNormalized } from '../models';
+import type { HarryPotterCharacterNormalized } from '../model';
 
 interface CharactersContextData {
   characters: HarryPotterCharacterNormalized[];
